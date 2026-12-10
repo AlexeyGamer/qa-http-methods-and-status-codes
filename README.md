@@ -95,9 +95,12 @@ resource), **5xx** — the problem is on the server side.
 
 ## Screenshots
 
-- 
-- 
--
+- <img width="3440" height="1440" alt="screenshotshead-request png" src="https://github.com/user-attachments/assets/84385209-f111-4d13-a89b-6c3cffc9ab07" />
+
+- <img width="3440" height="1440" alt="screenshotsoptions-request png" src="https://github.com/user-attachments/assets/7c6f2765-c4d8-433f-b693-7d272b775b93" />
+
+-<img width="881" height="354" alt="screenshotsstatus-code-200 png" src="https://github.com/user-attachments/assets/aa76aae2-7689-4782-995f-7e98bbc7d30c" />
+
 
 
 ## License
